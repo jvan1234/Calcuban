@@ -4,6 +4,7 @@
 #include <debug.h>
 #include <tice.h>
 // Compiled Graphics
+#include "game/GameInfo.h"
 #include "gfx/SOKO_GFX.h"
 // Class + Other info
 #include "game/Game.hpp"
@@ -49,16 +50,10 @@ int main()
     }
 
     // Initializes all puzzles
-    Puzzle::CreatePuzzle(&puzzles_tilemaps[0], PUZZLE1_NUM_BOXES, puzzles_boxes_x[0], puzzle1_boxes_y, puzzles_player_x[0], puzzle1_player_y);
-    Puzzle::CreatePuzzle(&puzzles_tilemaps[1], PUZZLE2_NUM_BOXES, puzzles_boxes_x[1], puzzle2_boxes_y, puzzles_player_x[1], puzzle2_player_y);
-    Puzzle::CreatePuzzle(&puzzle3_tilemap, PUZZLE3_NUM_BOXES, puzzles_boxes_x[2], puzzle3_boxes_y, puzzles_player_x[2], puzzle3_player_y);
-    Puzzle::CreatePuzzle(&puzzle4_tilemap, PUZZLE4_NUM_BOXES, puzzles_boxes_x[3], puzzle4_boxes_y, puzzles_player_x[3], puzzle4_player_y);
-    Puzzle::CreatePuzzle(&puzzle5_tilemap, PUZZLE5_NUM_BOXES, puzzles_boxes_x[4], puzzle5_boxes_y, puzzles_player_x[4], puzzle5_player_y);
-    Puzzle::CreatePuzzle(&puzzle6_tilemap, PUZZLE6_NUM_BOXES, puzzles_boxes_x[5], puzzle6_boxes_y, puzzles_player_x[5], puzzle6_player_y);
-    Puzzle::CreatePuzzle(&puzzle7_tilemap, PUZZLE7_NUM_BOXES, puzzles_boxes_x[6], puzzle7_boxes_y, puzzles_player_x[6], puzzle7_player_y);
-    Puzzle::CreatePuzzle(&puzzle8_tilemap, PUZZLE8_NUM_BOXES, puzzles_boxes_x[7], puzzle8_boxes_y, puzzles_player_x[7], puzzle8_player_y);
-    Puzzle::CreatePuzzle(&puzzle9_tilemap, PUZZLE9_NUM_BOXES, puzzles_boxes_x[8], puzzle9_boxes_y, puzzles_player_x[8], puzzle9_player_y);
-    Puzzle::CreatePuzzle(&puzzle10_tilemap, PUZZLE10_NUM_BOXES, puzzles_boxes_x[9], puzzle10_boxes_y, puzzles_player_x[9], puzzle10_player_y);
+    for (int i = 0; i < NUM_PUZZLES; i++)
+    {
+        Puzzle::CreatePuzzle(&puzzles_tilemaps[i], puzzles_box_num[i], puzzles_boxes_x[i], puzzles_boxes_y[i], puzzles_player_x[i], puzzles_player_y[i]);
+    }
     // Start Graphics
     gfx_Begin();
     // INIT SETTIGNS

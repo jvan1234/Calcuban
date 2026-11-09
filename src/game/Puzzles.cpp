@@ -144,7 +144,13 @@ uint8_t puzzles_boxes_y[NUM_PUZZLES][MAX_BOXES] = {
     {3, 4},
     {3, 3, 4},
     {2, 3},
-    {2, 2, 2}
+    {2, 2, 2}, // Puzzle 4
+    {3, 2, 4, 3},
+    {2, 2, 3},
+    {2, 3, 3, 4, 5, 5}, // Puzzle 7
+    {2, 2},
+    {2, 2},
+    {4, 4, 4}, // Puzzle 10
 };
 //
 uint8_t puzzle1_boxes_x[PUZZLE1_NUM_BOXES] = {1,3};
