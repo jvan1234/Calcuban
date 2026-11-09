@@ -15,18 +15,9 @@
 #define PADDING_Y 20
 
 uint8_t on_puzzle = 1;
-Object** Boxes;
+Object** Boxes = nullptr;
 Object* Player = nullptr;
-gfx_tilemap_t* cur_tilemap;
-
-/**
- * TODO:
- * I found a bug that I've been looking for forever by now. Heres how I replicated it:
- * - Start by undoing a move where you push a box
- * - Without letting go of the undo button, hold a direction
- * - Release Undo, letting your character move
- * - Undo back to when you pushed the box, the box will undo incorrectly!!
- */
+gfx_tilemap_t* cur_tilemap = nullptr;
 
 void InitPuzzle(uint8_t puzzle_on)
 {
@@ -58,16 +49,16 @@ int main()
     }
 
     // Initializes all puzzles
-    Puzzle::CreatePuzzle(&puzzle1_tilemap, PUZZLE1_NUM_BOXES, puzzle1_boxes_x, puzzle1_boxes_y, puzzle1_player_x, puzzle1_player_y);
-    Puzzle::CreatePuzzle(&puzzle2_tilemap, PUZZLE2_NUM_BOXES, puzzle2_boxes_x, puzzle2_boxes_y, puzzle2_player_x, puzzle2_player_y);
-    Puzzle::CreatePuzzle(&puzzle3_tilemap, PUZZLE3_NUM_BOXES, puzzle3_boxes_x, puzzle3_boxes_y, puzzle3_player_x, puzzle3_player_y);
-    Puzzle::CreatePuzzle(&puzzle4_tilemap, PUZZLE4_NUM_BOXES, puzzle4_boxes_x, puzzle4_boxes_y, puzzle4_player_x, puzzle4_player_y);
-    Puzzle::CreatePuzzle(&puzzle5_tilemap, PUZZLE5_NUM_BOXES, puzzle5_boxes_x, puzzle5_boxes_y, puzzle5_player_x, puzzle5_player_y);
-    Puzzle::CreatePuzzle(&puzzle6_tilemap, PUZZLE6_NUM_BOXES, puzzle6_boxes_x, puzzle6_boxes_y, puzzle6_player_x, puzzle6_player_y);
-    Puzzle::CreatePuzzle(&puzzle7_tilemap, PUZZLE7_NUM_BOXES, puzzle7_boxes_x, puzzle7_boxes_y, puzzle7_player_x, puzzle7_player_y);
-    Puzzle::CreatePuzzle(&puzzle8_tilemap, PUZZLE8_NUM_BOXES, puzzle8_boxes_x, puzzle8_boxes_y, puzzle8_player_x, puzzle8_player_y);
-    Puzzle::CreatePuzzle(&puzzle9_tilemap, PUZZLE9_NUM_BOXES, puzzle9_boxes_x, puzzle9_boxes_y, puzzle9_player_x, puzzle9_player_y);
-    Puzzle::CreatePuzzle(&puzzle10_tilemap, PUZZLE10_NUM_BOXES, puzzle10_boxes_x, puzzle10_boxes_y, puzzle10_player_x, puzzle10_player_y);
+    Puzzle::CreatePuzzle(&puzzles_tilemaps[0], PUZZLE1_NUM_BOXES, puzzles_boxes_x[0], puzzle1_boxes_y, puzzles_player_x[0], puzzle1_player_y);
+    Puzzle::CreatePuzzle(&puzzles_tilemaps[1], PUZZLE2_NUM_BOXES, puzzles_boxes_x[1], puzzle2_boxes_y, puzzles_player_x[1], puzzle2_player_y);
+    Puzzle::CreatePuzzle(&puzzle3_tilemap, PUZZLE3_NUM_BOXES, puzzles_boxes_x[2], puzzle3_boxes_y, puzzles_player_x[2], puzzle3_player_y);
+    Puzzle::CreatePuzzle(&puzzle4_tilemap, PUZZLE4_NUM_BOXES, puzzles_boxes_x[3], puzzle4_boxes_y, puzzles_player_x[3], puzzle4_player_y);
+    Puzzle::CreatePuzzle(&puzzle5_tilemap, PUZZLE5_NUM_BOXES, puzzles_boxes_x[4], puzzle5_boxes_y, puzzles_player_x[4], puzzle5_player_y);
+    Puzzle::CreatePuzzle(&puzzle6_tilemap, PUZZLE6_NUM_BOXES, puzzles_boxes_x[5], puzzle6_boxes_y, puzzles_player_x[5], puzzle6_player_y);
+    Puzzle::CreatePuzzle(&puzzle7_tilemap, PUZZLE7_NUM_BOXES, puzzles_boxes_x[6], puzzle7_boxes_y, puzzles_player_x[6], puzzle7_player_y);
+    Puzzle::CreatePuzzle(&puzzle8_tilemap, PUZZLE8_NUM_BOXES, puzzles_boxes_x[7], puzzle8_boxes_y, puzzles_player_x[7], puzzle8_player_y);
+    Puzzle::CreatePuzzle(&puzzle9_tilemap, PUZZLE9_NUM_BOXES, puzzles_boxes_x[8], puzzle9_boxes_y, puzzles_player_x[8], puzzle9_player_y);
+    Puzzle::CreatePuzzle(&puzzle10_tilemap, PUZZLE10_NUM_BOXES, puzzles_boxes_x[9], puzzle10_boxes_y, puzzles_player_x[9], puzzle10_player_y);
     // Start Graphics
     gfx_Begin();
     // INIT SETTIGNS

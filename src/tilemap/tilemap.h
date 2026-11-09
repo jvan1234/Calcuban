@@ -6,6 +6,7 @@
 #define X_OFF 0
 
 #include <graphx.h>
+#include "game/PuzzleInfo.h"
 
 extern gfx_tilemap_t puzzle1_tilemap;
 
@@ -26,5 +27,7 @@ extern gfx_tilemap_t puzzle8_tilemap;
 extern gfx_tilemap_t puzzle9_tilemap;
 
 extern gfx_tilemap_t puzzle10_tilemap;
+
+extern gfx_tilemap_t puzzles_tilemaps[NUM_PUZZLES];
 
 #endif

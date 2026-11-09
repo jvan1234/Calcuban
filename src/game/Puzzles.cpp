@@ -1,6 +1,8 @@
 #include "Puzzles.hpp"
 #include <cstdint>
 #include <graphx.h>
+#include "PuzzleInfo.h"
+
 
 uint8_t Puzzle::num_puzzles = 0;
 uint8_t* Puzzle::puzzles_box_num = new uint8_t[MAX_PUZZLES];
@@ -87,46 +89,64 @@ void Puzzle::End() {
 }
 
 // Raw init
+// Trying something:
+uint8_t puzzles_player_x[NUM_PUZZLES] = {
+    2, // Puzzle 1
+    3, // Puzzle 2
+    6, // Puzzle 3
+    6,
+    4,
+    10,
+    3,
+    6,
+    1,
+    2 // Puzzle 10
+};
+uint8_t puzzles_boxes_x[NUM_PUZZLES][MAX_BOXES] = {
+    {1, 3},
+    {2, 3, 3},
+    {6, 6},
+    {3,4,5},
+    {3,4,4,5},
+    {2,3,2},
+    {3,2,4,3,2,4},
+    {4,5},
+    {2,3},
+    {4,6,8}
+};
+//
 uint8_t puzzle1_boxes_x[PUZZLE1_NUM_BOXES] = {1,3};
 uint8_t puzzle1_boxes_y[PUZZLE1_NUM_BOXES] = {3, 4};
-uint8_t puzzle1_player_x = 2;
 uint8_t puzzle1_player_y = 3;
 
 uint8_t puzzle2_boxes_x[PUZZLE2_NUM_BOXES] = {2, 3, 3};
 uint8_t puzzle2_boxes_y[PUZZLE2_NUM_BOXES] = {3, 3, 4};
-uint8_t puzzle2_player_x = 3;
 uint8_t puzzle2_player_y = 2;
 
 
 uint8_t puzzle3_boxes_x[PUZZLE3_NUM_BOXES] = {6, 6};
 uint8_t puzzle3_boxes_y[PUZZLE3_NUM_BOXES] = {2, 3};
-uint8_t puzzle3_player_x = 6;
 uint8_t puzzle3_player_y = 4;
 
 uint8_t puzzle4_boxes_x[PUZZLE4_NUM_BOXES] = {3, 4, 5};
 uint8_t puzzle4_boxes_y[PUZZLE4_NUM_BOXES] = {2, 2, 2};
-uint8_t puzzle4_player_x = 6;
 uint8_t puzzle4_player_y = 2;
 
 
 uint8_t puzzle5_boxes_x[PUZZLE5_NUM_BOXES] = {3, 4, 4, 5};
 uint8_t puzzle5_boxes_y[PUZZLE5_NUM_BOXES] = {3, 2, 4, 3};
-uint8_t puzzle5_player_x = 4;
 uint8_t puzzle5_player_y = 3;
 
 uint8_t puzzle6_boxes_x[PUZZLE6_NUM_BOXES] = {2, 3, 2};
 uint8_t puzzle6_boxes_y[PUZZLE6_NUM_BOXES] = {2, 2, 3};
-uint8_t puzzle6_player_x = 10;
 uint8_t puzzle6_player_y = 2;
 
 uint8_t puzzle7_boxes_x[PUZZLE7_NUM_BOXES] = {3, 2, 4, 3, 2, 4};
 uint8_t puzzle7_boxes_y[PUZZLE7_NUM_BOXES] = {2, 3, 3, 4, 5, 5};
-uint8_t puzzle7_player_x = 3;
 uint8_t puzzle7_player_y= 5;
 
 uint8_t puzzle8_boxes_x[PUZZLE8_NUM_BOXES] = {4, 5};
 uint8_t puzzle8_boxes_y[PUZZLE8_NUM_BOXES] = {2, 2};
-uint8_t puzzle8_player_x = 6;
 uint8_t puzzle8_player_y = 1;
 
 uint8_t puzzle9_boxes_x[PUZZLE9_NUM_BOXES] = {2, 3};

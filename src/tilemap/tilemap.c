@@ -260,3 +260,146 @@ gfx_tilemap_t puzzle10_tilemap = {
     .y_loc = Y_OFF,
     .x_loc = X_OFF
 };
+
+gfx_tilemap_t puzzles_tilemaps[NUM_PUZZLES] = {
+    {
+        .map = puzzle1_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH, // Square is W * W so this is fine right?
+        .tile_width = TILE_WIDTH,
+        .draw_height = 7,
+        .draw_width = 6,
+        .type_width = gfx_tile_16_pixel,
+        .type_height = gfx_tile_16_pixel,
+        .height = 7,
+        .width = 6,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    },
+    {
+        .map = puzzle2_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 7,
+        .draw_width = 6,
+        .type_width = gfx_tile_16_pixel,
+        .type_height = gfx_tile_16_pixel,
+        .height = 7,
+        .width = 6,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    }, // Puzzle 2
+    {
+        .map = puzzle3_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 6,
+        .draw_width = 9,
+        .type_width = gfx_tile_16_pixel,
+        .type_height = gfx_tile_16_pixel,
+        .height = 6,
+        .width = 9,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    }, // Puzzle 3
+    {
+        .map = puzzle4_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 6,
+        .draw_width = 8,
+        .type_width = gfx_tile_16_pixel,
+        .type_height = gfx_tile_16_pixel,
+        .height = 6,
+        .width = 8,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    }, // Puzzle 4
+    {
+        .map = puzzle5_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 7,
+        .draw_width = 8,
+        .type_width = gfx_tile_16_pixel,
+        .type_height = gfx_tile_16_pixel,
+        .height = 7,
+        .width = 8,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    },
+    {
+        .map = puzzle6_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 6,
+        .draw_width = 12,
+        .type_width = gfx_tile_16_pixel,
+        .type_height = gfx_tile_16_pixel,
+        .height = 6,
+        .width = 12,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    },
+    {
+        .map = puzzle7_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 8,
+        .draw_width = 7,
+        .type_width = gfx_tile_16_pixel,
+        .type_height = gfx_tile_16_pixel,
+        .height = 8,
+        .width = 7,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    },
+    {
+        .map = puzzle8_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 12,
+        .draw_width = 8,
+        .type_height = gfx_tile_16_pixel,
+        .type_width = gfx_tile_16_pixel,
+        .height = 12,
+        .width = 8,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    },
+    {
+        .map = puzzle9_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 7,
+        .draw_width = 6,
+        .type_height = gfx_tile_16_pixel,
+        .type_width = gfx_tile_16_pixel,
+        .height = 7,
+        .width = 6,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    },
+    {
+        .map = puzzle10_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 8,
+        .draw_width = 11,
+        .type_height = gfx_tile_16_pixel,
+        .type_width = gfx_tile_16_pixel,
+        .height = 8,
+        .width = 11,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    }, // Puzzle 10
+};
