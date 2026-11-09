@@ -3,7 +3,7 @@
 
 #include <cstdint>
 #include <graphx.h>
-#include "PuzzleInfo.h"
+#include "GameInfo.h"
 
 #define WALL_TILE 1
 #define WIN_TILE 2
@@ -32,10 +32,12 @@ class Puzzle {
 };
 
 
-
+extern uint8_t puzzles_box_num[NUM_PUZZLES];
 extern uint8_t puzzles_player_x[NUM_PUZZLES];
+extern uint8_t puzzles_player_y[NUM_PUZZLES];
 #define MAX_BOXES 6
 extern uint8_t puzzles_boxes_x[NUM_PUZZLES][MAX_BOXES];
+extern uint8_t puzzles_boxes_y[NUM_PUZZLES][MAX_BOXES];
 #define PUZZLE1_NUM_BOXES 2
 extern uint8_t puzzle1_boxes_x[PUZZLE1_NUM_BOXES];
 extern uint8_t puzzle1_boxes_y[PUZZLE1_NUM_BOXES];

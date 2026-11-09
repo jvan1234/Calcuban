@@ -1,7 +1,7 @@
 #include "Puzzles.hpp"
 #include <cstdint>
 #include <graphx.h>
-#include "PuzzleInfo.h"
+#include "GameInfo.h"
 
 
 uint8_t Puzzle::num_puzzles = 0;
@@ -90,6 +90,20 @@ void Puzzle::End() {
 
 // Raw init
 // Trying something:
+// Box Number
+uint8_t puzzles_box_num[NUM_PUZZLES] = {
+    2, // Puzzle 1
+    3, // Puzzle 2
+    2, // Puzzle 3
+    3, // Puzzle 4
+    4, // Puzzle 5
+    3, // Puzzle 6
+    6, // Puzzle 7
+    2, // Puzzle 8
+    2, // Puzzle 9
+    3, // Puzzle 10
+};
+// Player X
 uint8_t puzzles_player_x[NUM_PUZZLES] = {
     2, // Puzzle 1
     3, // Puzzle 2
@@ -102,6 +116,18 @@ uint8_t puzzles_player_x[NUM_PUZZLES] = {
     1,
     2 // Puzzle 10
 };
+uint8_t puzzles_player_y[NUM_PUZZLES] = {
+    3,
+    2,
+    4,
+    2,
+    3,
+    2,
+    5,
+    1,
+    2,
+    4
+};
 uint8_t puzzles_boxes_x[NUM_PUZZLES][MAX_BOXES] = {
     {1, 3},
     {2, 3, 3},
@@ -113,6 +139,12 @@ uint8_t puzzles_boxes_x[NUM_PUZZLES][MAX_BOXES] = {
     {4,5},
     {2,3},
     {4,6,8}
+};
+uint8_t puzzles_boxes_y[NUM_PUZZLES][MAX_BOXES] = {
+    {3, 4},
+    {3, 3, 4},
+    {2, 3},
+    {2, 2, 2}
 };
 //
 uint8_t puzzle1_boxes_x[PUZZLE1_NUM_BOXES] = {1,3};

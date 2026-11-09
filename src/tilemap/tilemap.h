@@ -1,12 +1,8 @@
 #ifndef TILEMAP_H
 #define TILEMAP_H
 
-#define TILE_WIDTH 16
-#define Y_OFF 0
-#define X_OFF 0
-
 #include <graphx.h>
-#include "game/PuzzleInfo.h"
+#include "game/GameInfo.h"
 
 extern gfx_tilemap_t puzzle1_tilemap;
 

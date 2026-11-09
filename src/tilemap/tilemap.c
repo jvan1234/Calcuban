@@ -2,10 +2,6 @@
 #include <graphx.h>
 #include "gfx/SOKO_GFX.h"
 
-#define TILE_WIDTH 16
-#define Y_OFF 0
-#define X_OFF 0
-
 unsigned char puzzle1_map[42] =
 {
     0x01,0x01,0x01,0x01,0x00,0x00,
