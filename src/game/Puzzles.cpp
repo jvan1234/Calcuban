@@ -108,13 +108,13 @@ uint8_t puzzles_player_x[NUM_PUZZLES] = {
     2, // Puzzle 1
     3, // Puzzle 2
     6, // Puzzle 3
-    6,
-    4,
-    10,
+    6, // Puzzle 4
+    4, // Puzzle 5
+    10, // Puzzle 6
     3,
     6,
     1,
-    2 // Puzzle 10
+    2, // Puzzle 10
 };
 uint8_t puzzles_player_y[NUM_PUZZLES] = {
     3,
