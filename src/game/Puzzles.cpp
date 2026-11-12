@@ -102,6 +102,8 @@ uint8_t puzzles_box_num[NUM_PUZZLES] = {
     2, // Puzzle 8
     2, // Puzzle 9
     3, // Puzzle 10
+    2, // Puzzle 11
+    2, // Puzzle 12
 };
 // Player X
 uint8_t puzzles_player_x[NUM_PUZZLES] = {
@@ -115,18 +117,22 @@ uint8_t puzzles_player_x[NUM_PUZZLES] = {
     6,
     1,
     2, // Puzzle 10
+    6, // Puzzle 11
+    4,
 };
 uint8_t puzzles_player_y[NUM_PUZZLES] = {
-    3,
+    3, // Puzzle 1
     2,
-    4,
+    4, // Puzzle 3
     2,
-    3,
+    3, // Puzzle 5
     2,
-    5,
+    5, // Puzzle 7
     1,
-    2,
-    4
+    2, // Puzzle 9
+    4,
+    2, // Puzzle 11
+    4, // Puzzle 12
 };
 uint8_t puzzles_boxes_x[NUM_PUZZLES][MAX_BOXES] = {
     {1, 3},
@@ -138,7 +144,9 @@ uint8_t puzzles_boxes_x[NUM_PUZZLES][MAX_BOXES] = {
     {3,2,4,3,2,4},
     {4,5},
     {2,3},
-    {4,6,8}
+    {4,6,8},
+    {6, 6},
+    {2, 3},
 };
 uint8_t puzzles_boxes_y[NUM_PUZZLES][MAX_BOXES] = {
     {3, 4},
@@ -151,4 +159,6 @@ uint8_t puzzles_boxes_y[NUM_PUZZLES][MAX_BOXES] = {
     {2, 2},
     {2, 2},
     {4, 4, 4}, // Puzzle 10
+    {3, 4}, // Puzzle 11
+    {2, 3},
 };

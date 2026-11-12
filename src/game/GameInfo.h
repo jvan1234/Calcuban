@@ -9,7 +9,7 @@ extern "C" {
 #define Y_OFF 0
 #define X_OFF 0
 
-#define NUM_PUZZLES 10
+#define NUM_PUZZLES 12
 
 #ifdef __cplusplus
 }

@@ -13,21 +13,6 @@ unsigned char puzzle1_map[42] =
     0x01,0x01,0x01,0x01,0x00,0x00
 };
 
-gfx_tilemap_t puzzle1_tilemap = {
-    .map = puzzle1_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH, // Square is W * W so this is fine right?
-    .tile_width = TILE_WIDTH,
-    .draw_height = 7,
-    .draw_width = 6,
-    .type_width = gfx_tile_16_pixel,
-    .type_height = gfx_tile_16_pixel,
-    .height = 7,
-    .width = 6,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
-};
-
 unsigned char puzzle2_map[42] = {
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01,
     0x01, 0x00, 0x00, 0x00, 0x00, 0x01,
@@ -36,21 +21,6 @@ unsigned char puzzle2_map[42] = {
     0x01, 0x00, 0x02, 0x02, 0x00, 0x01,
     0x01, 0x00, 0x00, 0x00, 0x00, 0x01,
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-};
-
-gfx_tilemap_t puzzle2_tilemap = {
-    .map = puzzle2_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 7,
-    .draw_width = 6,
-    .type_width = gfx_tile_16_pixel,
-    .type_height = gfx_tile_16_pixel,
-    .height = 7,
-    .width = 6,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
 };
 
 unsigned char puzzle3_map[54] = {
@@ -62,21 +32,6 @@ unsigned char puzzle3_map[54] = {
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
 };
 
-gfx_tilemap_t puzzle3_tilemap = {
-    .map = puzzle3_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 6,
-    .draw_width = 9,
-    .type_width = gfx_tile_16_pixel,
-    .type_height = gfx_tile_16_pixel,
-    .height = 6,
-    .width = 9,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
-};
-
 unsigned char puzzle4_map[48] = {
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01,
     0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01,
@@ -84,21 +39,6 @@ unsigned char puzzle4_map[48] = {
     0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01,
     0x01, 0x01, 0x01, 0x01, 0x01, 0x00, 0x00, 0x01,
     0x00, 0x00, 0x00, 0x00, 0x01, 0x01, 0x01, 0x01
-};
-
-gfx_tilemap_t puzzle4_tilemap = {
-    .map = puzzle4_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 6,
-    .draw_width = 8,
-    .type_width = gfx_tile_16_pixel,
-    .type_height = gfx_tile_16_pixel,
-    .height = 6,
-    .width = 8,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
 };
 
 unsigned char puzzle5_map[56] = {
@@ -111,21 +51,6 @@ unsigned char puzzle5_map[56] = {
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
 };
 
-gfx_tilemap_t puzzle5_tilemap = {
-    .map = puzzle5_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 7,
-    .draw_width = 8,
-    .type_width = gfx_tile_16_pixel,
-    .type_height = gfx_tile_16_pixel,
-    .height = 7,
-    .width = 8,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
-};
-
 unsigned char puzzle6_map[72] = {
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x00, 0x01, 0x01, 0x01, 0x01, 0x01,
     0x01, 0x00, 0x00, 0x00, 0x00, 0x01, 0x01, 0x01, 0x00, 0x00, 0x00, 0x01,
@@ -133,21 +58,6 @@ unsigned char puzzle6_map[72] = {
     0x01, 0x00, 0x00, 0x00, 0x01, 0x02, 0x02, 0x02, 0x00, 0x00, 0x00, 0x01,
     0x01, 0x00, 0x00, 0x00, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01,
     0x01, 0x01, 0x01, 0x01, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
-};
-
-gfx_tilemap_t puzzle6_tilemap = {
-    .map = puzzle6_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 6,
-    .draw_width = 12,
-    .type_width = gfx_tile_16_pixel,
-    .type_height = gfx_tile_16_pixel,
-    .height = 6,
-    .width = 12,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
 };
 
 unsigned char puzzle7_map[56] = {
@@ -159,21 +69,6 @@ unsigned char puzzle7_map[56] = {
     0x01, 0x00, 0x00, 0x02, 0x00, 0x00, 0x01,
     0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01,
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-};
-
-gfx_tilemap_t puzzle7_tilemap = {
-    .map = puzzle7_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 8,
-    .draw_width = 7,
-    .type_width = gfx_tile_16_pixel,
-    .type_height = gfx_tile_16_pixel,
-    .height = 8,
-    .width = 7,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
 };
 
 unsigned char puzzle8_map[96] = {
@@ -191,21 +86,6 @@ unsigned char puzzle8_map[96] = {
     0x00, 0x00, 0x01, 0x01, 0x01, 0x01, 0x01, 0x00
 };
 
-gfx_tilemap_t puzzle8_tilemap = {
-    .map = puzzle8_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 12,
-    .draw_width = 8,
-    .type_height = gfx_tile_16_pixel,
-    .type_width = gfx_tile_16_pixel,
-    .height = 12,
-    .width = 8,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
-};
-
 unsigned char puzzle9_map[42] = {
     0x01, 0x01, 0x01, 0x01, 0x01, 0x00,
     0x01, 0x02, 0x00, 0x00, 0x01, 0x01,
@@ -214,21 +94,6 @@ unsigned char puzzle9_map[42] = {
     0x00, 0x01, 0x01, 0x00, 0x00, 0x01,
     0x00, 0x00, 0x01, 0x01, 0x02, 0x01,
     0x00, 0x00, 0x00, 0x01, 0x01, 0x01
-};
-
-gfx_tilemap_t puzzle9_tilemap = {
-    .map = puzzle9_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 7,
-    .draw_width = 6,
-    .type_height = gfx_tile_16_pixel,
-    .type_width = gfx_tile_16_pixel,
-    .height = 7,
-    .width = 6,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
 };
 
 unsigned char puzzle10_map[88] = {
@@ -242,19 +107,26 @@ unsigned char puzzle10_map[88] = {
     0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x00, 0x00
 };
 
-gfx_tilemap_t puzzle10_tilemap = {
-    .map = puzzle10_map,
-    .tiles = tileset_tiles,
-    .tile_height = TILE_WIDTH,
-    .tile_width = TILE_WIDTH,
-    .draw_height = 8,
-    .draw_width = 11,
-    .type_height = gfx_tile_16_pixel,
-    .type_width = gfx_tile_16_pixel,
-    .height = 8,
-    .width = 11,
-    .y_loc = Y_OFF,
-    .x_loc = X_OFF
+unsigned char puzzle11_map[72] = {
+    0x00, 0x00, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x00,
+    0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x00, 0x01, 0x00,
+    0x00, 0x00, 0x01, 0x00, 0x01, 0x01, 0x00, 0x01, 0x01,
+    0x01, 0x01, 0x01, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01,
+    0x01, 0x00, 0x02, 0x02, 0x01, 0x00, 0x00, 0x00, 0x01,
+    0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01,
+    0x01, 0x00, 0x00, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01,
+    0x01, 0x01, 0x01, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00
+};
+
+unsigned char puzzle12_map[72] = {
+    0x01, 0x01, 0x01, 0x01, 0x01, 0x00, 0x00, 0x00, 0x00,
+    0x01, 0x00, 0x00, 0x00, 0x01, 0x01, 0x00, 0x00, 0x00,
+    0x01, 0x00, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00,
+    0x01, 0x01, 0x00, 0x00, 0x00, 0x01, 0x01, 0x01, 0x01,
+    0x00, 0x01, 0x01, 0x01, 0x00, 0x02, 0x00, 0x00, 0x01,
+    0x00, 0x00, 0x01, 0x00, 0x00, 0x02, 0x01, 0x00, 0x01,
+    0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01,
+    0x00, 0x00, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01,
 };
 
 gfx_tilemap_t puzzles_tilemaps[NUM_PUZZLES] = {
@@ -398,4 +270,32 @@ gfx_tilemap_t puzzles_tilemaps[NUM_PUZZLES] = {
         .y_loc = Y_OFF,
         .x_loc = X_OFF
     }, // Puzzle 10
+    {
+        .map = puzzle11_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 8,
+        .draw_width = 9,
+        .type_height = gfx_tile_16_pixel,
+        .type_width = gfx_tile_16_pixel,
+        .height = 8,
+        .width = 9,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    }, // Puzzle 11
+    {
+        .map = puzzle12_map,
+        .tiles = tileset_tiles,
+        .tile_height = TILE_WIDTH,
+        .tile_width = TILE_WIDTH,
+        .draw_height = 8,
+        .draw_width = 9,
+        .type_height = gfx_tile_16_pixel,
+        .type_width = gfx_tile_16_pixel,
+        .height = 8,
+        .width = 9,
+        .y_loc = Y_OFF,
+        .x_loc = X_OFF
+    }, // Puzzle 12
 };
