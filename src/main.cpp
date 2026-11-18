@@ -88,6 +88,7 @@ int main()
         special_keys_3 = kb_Data[6];
 
         gfx_FillScreen(2);
+        gfx_Tilemap_NoClip(&title_screen_tilemap, 0, 0);
         gfx_PrintStringXY("Calcuban", PADDING_X, PADDING_Y);
         gfx_SwapDraw();
     } while (!(special_keys_1 & kb_Mode || special_keys_3 & kb_Enter));
