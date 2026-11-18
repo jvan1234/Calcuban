@@ -19,7 +19,7 @@ class Puzzle {
         static uint8_t* puzzles_player_pos_y;
         static gfx_tilemap_t** puzzles_tilemaps;
     public:
-        // TODO: function for making puzzles
+        // Creates puzzles based on values
         static void CreatePuzzle(gfx_tilemap_t* tilemap, const uint8_t& box_c, uint8_t* boxes_x, uint8_t* boxes_y, const uint8_t& player_x, const uint8_t& player_y);
         static uint8_t* GetBoxesX(uint8_t puzzle_num);
         static uint8_t* GetBoxesY(uint8_t puzzle_num);

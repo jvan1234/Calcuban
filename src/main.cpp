@@ -2,6 +2,7 @@
 #include <graphx.h>
 #include <keypadc.h>
 #include <debug.h>
+#include <ti/getcsc.h>
 #include <tice.h>
 // Compiled Graphics
 #include "game/GameInfo.h"
@@ -67,6 +68,7 @@ int main()
     kb_key_t arrow_keys;
     kb_key_t special_keys_1;
     kb_key_t special_keys_2;
+    kb_key_t special_keys_3;
     // Game centric
     Game::Direction dir;
     bool won = false;
@@ -78,6 +80,18 @@ int main()
 
     uint8_t goal_c = 0;
 
+    do {
+        kb_Scan();
+        // Fetches key press information
+        arrow_keys = kb_Data[7];
+        special_keys_1 = kb_Data[1];
+        special_keys_3 = kb_Data[6];
+
+        gfx_FillScreen(2);
+        gfx_PrintStringXY("Calcuban", PADDING_X, PADDING_Y);
+        gfx_SwapDraw();
+    } while (!(special_keys_1 & kb_Mode || special_keys_3 & kb_Enter));
+    while (!os_GetCSC());
     do {
         kb_Scan();
         // Fetches key press information
@@ -102,7 +116,6 @@ int main()
             // Move the player, always consider it a valid move at first
             Player->Move(dir);
             valid_move = true;
-
             // If the player hits a wall, its an invalid move. Reset it's position
             if (Player->OverlapsWall(cur_tilemap)) {
                 Player->Move(Game::mirror_dir(dir));
