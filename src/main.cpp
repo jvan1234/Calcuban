@@ -19,6 +19,7 @@
 uint8_t on_puzzle = 1;
 Object** Boxes = nullptr;
 Object* Player = nullptr;
+Object* Cursor = nullptr;
 gfx_tilemap_t* cur_tilemap = nullptr;
 
 void InitPuzzle(uint8_t puzzle_on)
@@ -80,6 +81,11 @@ int main()
 
     uint8_t goal_c = 0;
 
+    // Title Screen
+    // -- Init
+    Cursor = new Object(cursor, cursor_width);
+
+    // -- Loop
     do {
         kb_Scan();
         // Fetches key press information
@@ -91,6 +97,12 @@ int main()
         gfx_Tilemap_NoClip(&title_screen_tilemap, 0, 0);
         gfx_PrintStringXY("Calcuban", PADDING_X, PADDING_Y);
         gfx_SwapDraw();
+
+        // Cursor
+        if (arrow_keys & (kb_Up | kb_Down))
+        {
+
+        }
     } while (!(special_keys_1 & kb_Mode || special_keys_3 & kb_Enter));
     while (!os_GetCSC());
     do {
